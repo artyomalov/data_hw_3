@@ -2,7 +2,7 @@ from pathlib import Path
 from os import getenv
 
 ROOT = Path(__file__).resolve().parent
-DATA = Path(getenv("HOTEL_DATA", ROOT))
+DATA = Path(getenv("HOTEL_DATA", ROOT / "data"))
 OUTPUT = Path(getenv("HOTEL_OUTPUT", ROOT / "output"))
 
 SCHEMAS = {
