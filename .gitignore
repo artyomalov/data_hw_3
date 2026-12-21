@@ -1,0 +1,6 @@
+output/
+__pycache__/
+.venv/
+.airflow/
+spark-warehouse/
+*.log
